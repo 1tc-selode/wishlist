@@ -1697,6 +1697,9 @@ Authorization: Bearer {token}
 #### POST /register
 Új felhasználó regisztrálása.
 
+<img width="1161" height="711" alt="image" src="https://github.com/user-attachments/assets/baa2d950-6638-4388-a2d6-88205ffddedd" />
+
+
 **Kérés törzse:**
 ```json
 {
@@ -1736,6 +1739,9 @@ Authorization: Bearer {token}
 #### POST /login
 Bejelentkezés e-mail címmel és jelszóval.
 
+<img width="1186" height="660" alt="image" src="https://github.com/user-attachments/assets/3ec5dc09-a99c-413e-bf96-60d9f12ef3e8" />
+
+
 **Kérés törzse:**
 ```json
 {
@@ -1771,6 +1777,9 @@ Bejelentkezés e-mail címmel és jelszóval.
 
 #### GET /products
 Összes termék lekérése (publikus, autentikáció nélkül).
+
+<img width="1205" height="695" alt="image" src="https://github.com/user-attachments/assets/8d2c9fd5-25ee-45d2-9e82-40d54260ceb2" />
+
 
 **Válasz:** 200 OK
 ```json
